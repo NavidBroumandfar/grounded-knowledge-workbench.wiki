@@ -1,5 +1,7 @@
 # Grounded Knowledge Workbench
 
+<img align="right" width="205" src="https://raw.githubusercontent.com/wiki/NavidBroumandfar/grounded-knowledge-workbench/images/guide.png" alt="Three reference documents with a lock controlling access.">
+
 **Which documents should be available before an AI assistant starts answering?** This example lets you inspect the selection directly using three fictional documents.
 
 ## Compare the same collection across roles
